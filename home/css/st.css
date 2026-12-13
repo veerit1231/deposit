@@ -1,0 +1,28 @@
+.Style1 {
+	font-family: "MS Sans Serif";
+	font-size: 14px;
+	font-weight: normal;
+	color: #000000;
+}
+.SField {
+	font-family: "MS Sans Serif";
+	font-size: 14px;
+	font-weight: normal;
+	color: #000000;
+	background-color: #E6FCD6;
+	border: 1px solid #479609;
+}
+.NormalSt {
+
+	font-family: "MS Sans Serif";
+	font-size: 14px;
+	font-weight: normal;
+	color: #FFFFFF;
+}
+.BoldStyle {
+
+	font-family: "Trebuchet MS";
+	font-size: 14px;
+	font-weight: bold;
+	color: #000000;
+}

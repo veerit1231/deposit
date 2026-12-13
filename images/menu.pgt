@@ -1,0 +1,44 @@
+========== Description Part Begin ==========
+ProgID = PageletServer.DynamicMenu
+Version = 4.00
+========== Description Part End ==========
+========== Parameter Part Begin ==========
+CrossFrame = 0;0;0;0;;1;
+MenuBody0 = 13;0;2;3;0;0;0;0;0;0;16252927;0;0;50;1;1;1;0;0;0;0;16777215;0;;3
+MenuBody1 = 3;1;2;3;0;0;0;0;0;0;16252927;0;0;50;1;1;1;0;0;0;0;16252927;0;;3
+MenuBody2 = 15;1;2;3;0;0;0;0;0;0;16252927;0;0;50;1;1;1;0;0;0;0;16252927;0;;3
+MenuItem0_0 = 0;1;;;0;หน้าแรก;0;0;1;;../index.html;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/home.gif;../images/home.gif;16;16;0;;;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem0_1 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem0_10 = 2;2;;;0;เก็บข้อมูลนอกเหนือจากงบทดลอง;0;0;1;;;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/folder_add.jpg;../images/folder_add.jpg;16;16;0;;;-1;-1;0;;;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem0_11 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem0_12 = 0;1;;;0;ออกจากระบบ;0;0;1;;../home/logout.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/delete1.gif;../images/delete1.gif;16;16;0;;;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem0_2 = 0;1;;;0;บริหารผังบัญชีมาตรฐาน;0;0;1;;../manage_plan/display_trial_plan.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/text_tree.gif;../images/text_tree.gif;16;16;0;;;-1;-1;0;;;-1;-1;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem0_3 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem0_4 = 0;1;;;0;ตั้งค่างบทดลอง;0;0;1;;../recordmgnt/record_setting.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/document_edit.gi;../images/document_edit.gi;16;16;0;;;-1;-1;0;;;-1;-1;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem0_5 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem0_6 = 0;1;;;0;บันทึกข้อมูลงบทดลอง;0;0;1;;../record_trial/search_trial.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/o_addpage.gif;../images/o_addpage.gif;16;16;0;;;-1;-1;0;;;-1;-1;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem0_7 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem0_8 = 3;2;;;0;รายงานงบทดลอง;0;0;1;;;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/show_all;../images/show_all;16;16;0;;;-1;-1;0;;;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem0_9 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem1_0 = 0;1;;;0;รายงานงบทดลองตามเงื่อนไข (ระบุเดือน);0;0;1;;../search_report/search_report1.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/document_text.gif;../images/document_text.gif;16;16;0;;;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem1_1 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem1_2 = 0;1;;;0;รายงานสรุปผลงบทดลองตามเงื่อนไข;0;0;1;;../search_report/search_report2.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/document_text.gif;../images/document_text.gif;16;16;0;;;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem2_0 = 0;1;;;0;จ่ายเงินกู้;0;0;1;;../without_trial/pay_loan_input.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/document.gif;../images/document.gif;-1;-1;0;;;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem2_1 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem2_10 = 0;1;;;0;รายละเอียดเงินลงทุนที่กองทุนส่วนบุคคลนำไปลงทุน ณ วันสิ้นเดือน;0;0;1;;../without_trial/private_capital_input.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/document.gif;../images/document.gif;-1;-1;0;;;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem2_11 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem2_12 = 0;1;;;0;อัตราดอกเบี้ยเงินรับฝาก;0;0;1;;../without_trial/charge_deposit_input.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/document.gif;../images/document.gif;-1;-1;0;;;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem2_13 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem2_14 = 0;1;;;0;อัตราดอกเบี้ยเงินให้กู้ยืม;0;0;1;;../without_trial/charge_withdraw_input.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/document.gif;../images/document.gif;-1;-1;0;;;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem2_2 = 0;1;;;0;รับชำระหนี้จากลูกหนี้เงินกู้;0;0;1;;../without_trial/receive_loan_input.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/document.gif;../images/document.gif;-1;-1;0;;;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem2_3 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem2_4 = 0;1;;;0;ธุรกิจจัดหาสินค้ามาจำหน่าย (ถ้ามี);0;0;1;;../without_trial/product_sell_input.ph;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/document.gif;../images/document.gif;-1;-1;0;;;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem2_5 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem2_6 = 0;1;;;0;ธุรกิจให้บริการ (ถ้ามี);0;0;1;;../without_trial/service_business_input.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/document.gif;../images/document.gif;16;16;0;;;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem2_7 = 0;0;;;0;1;0;0;;;-1;-1;0
+MenuItem2_8 = 0;1;;;0;เงินรับฝากระหว่างเดือน;0;0;1;;../without_trial/deposit_month_input.php;_self;;1;16777215;16576217;0;0;;;3;3;3;1;0;0;16252927;16252927;16252927;16252927;0;0;0;0;../images/document.gif;../images/document.gif;-1;-1;0;;;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\arrow_r.gif;7;7;0;Verdana;Verdana;8;8;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+MenuItem2_9 = 0;0;;;0;1;0;0;;;-1;-1;0
+Scrolling0 = 0;16252927;1;14073525;1;;;3;3;0;1;1;16252927;16252927;16252927;16252927;1;0;0;0;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\left_disabled.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\left_enabled.gif;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\right_disabled.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\right_enabled.gif;-1;-1;0
+Scrolling1 = 0;16252927;1;14073525;1;;;3;3;0;1;1;16252927;16252927;16252927;16252927;1;0;0;0;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\up_disabled.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\up_enabled.gif;-1;-1;0;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\down_disabled.gif;C:\\Program Files\\SourceTec\\Sothink DHTMLMenu\\Resource\\down_enabled.gif;-1;-1;0
+TopMenuBody = 2;430;menu13e2;0;0;0;0;0;0;0;1000;250;0;;1;0;0;;1;0;100;0;;67108896
+========== Parameter Part End ==========

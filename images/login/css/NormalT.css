@@ -1,0 +1,162 @@
+.Doae_Style {
+	font-family: "MS Sans Serif";
+	font-size: 11px;
+	font-weight: normal;
+	color: #000000;
+}
+.Doae_Style_R {
+	font-family: "MS Sans Serif";
+	font-size: 8px;
+	font-weight: normal;
+	color: #000000;
+}
+.NormalT {
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: bold;
+	color: #006600;
+	text-decoration: none;
+}
+.NormalT a:link {
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: bold;
+	color: #048EB5;
+	text-decoration: none;
+}
+.NormalT a:visited {
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: bold;
+	color: #048CB4;
+	text-decoration: none;
+}
+.NormalT a:hover {
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: bold;
+	color: #94AE41;
+	text-decoration: none;
+}
+.NormalT a:active {
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: bold;
+	color: #038DB4;
+	text-decoration: none;
+}
+.fieldDoteNews {
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: normal;
+	color: #333333;
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-bottom-width: 1px;
+	border-left-width: 0px;
+	border-top-style: dotted;
+	border-right-style: dotted;
+	border-bottom-style: dotted;
+	border-left-style: dotted;
+	border-top-color: #FFCC66;
+	border-right-color: #FFCC66;
+	border-bottom-color: #FFCC66;
+	border-left-color: #FFCC66;
+}
+.fieldLogin {
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: normal;
+	color: #000000;
+	background-color: #F9E777;
+	border: 1px solid #006600;
+}
+.Normatext {
+
+	font-family: "MS Sans Serif";
+	font-size: 14px;
+	font-weight: bold;
+	color: #766806;
+	text-decoration: none;
+}
+.Normatext a:link {
+
+	font-family: "MS Sans Serif";
+	font-size: 14px;
+	font-weight: bold;
+	color: #766806;
+	text-decoration: none;
+}
+.Normatext a:visited {
+
+	font-family: "MS Sans Serif";
+	font-size: 14px;
+	font-weight: bold;
+	color: #766806;
+	text-decoration: none;
+}
+.Normatext a:hover {
+
+	font-family: "MS Sans Serif";
+	font-size: 14px;
+	font-weight: bold;
+	color: #006600;
+	text-decoration: none;
+}
+.Normatext a:active {
+
+	font-family: "MS Sans Serif";
+	font-size: 14px;
+	font-weight: bold;
+	color: #766806;
+	text-decoration: none;
+}
+.NormalT1 {
+
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: normal;
+	color: #000000;
+	text-decoration: none;
+}
+.NormalT1 a:link {
+
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: normal;
+	color: #000000;
+	text-decoration: none;
+}
+.NormalT1 a:visited {
+
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: normal;
+	color: #000000;
+	text-decoration: none;
+}
+.NormalT1 a:hover {
+
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: normal;
+	color: #669900;
+	text-decoration: none;
+}
+.NormalT1 a:active {
+
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: normal;
+	color: #000000;
+	text-decoration: none;
+}
+.fieldLo {
+
+	font-family: "MS Sans Serif";
+	font-size: 12px;
+	font-weight: normal;
+	color: #000000;
+	background-color: #80B857;
+	border: 1px solid #006600;
+}

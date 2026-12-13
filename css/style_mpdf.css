@@ -1,0 +1,334 @@
+BODY,TABLE,TD,TH,TR {
+    FONT-SIZE: 12px; 
+    LINE-HEIGHT: 14px; 
+    margin-left: 0px;
+    margin-top: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+}
+
+.inputnormalnumeric{
+    font-family: thsarabun;
+    font-size: 12px;
+    font-weight: normal;
+    text-align:right;
+    border-style:solid;
+}
+
+.inputnumeric{
+    font-family: thsarabun;
+    font-size: 12px;
+    font-weight: normal;
+    text-align:right;
+    background-color:#E1ECFD;
+    color:#000099;		
+    border-color: #CCCCCC;
+}
+
+.inputtextnumber{
+    font-family: thsarabun;
+    font-size: 12px;
+    font-weight: normal;
+    text-align:left;
+    background-color:#FEFBDA;
+    color:#000099;		
+    border-color: #CCCCCC;
+}
+
+.inputsummarize{
+    background-color:#DADADA;
+    font-family: thsarabun;
+    font-size: 12px;
+    text-align:right;
+}
+
+.inputgetvalue{
+    font-size: 12px;
+    font-family: "thsarabun";
+    font-weight: normal;
+    text-align:right;
+    background-color:#F9EAC6;
+    color:#000099;
+    border-style:solid;
+}
+
+.inputcalculate{
+    font-size: 12px;
+    font-family: "thsarabun";
+    font-weight: normal;
+    text-align:right;
+    background-color:#C5E6B5;
+    color:#000099;	
+    border-style:solid;
+}
+
+.U{
+    text-decoration:underline;
+}
+
+.B{
+    font-weight:bold
+}
+
+
+
+
+.Bg{
+    background-color:#D7D7C8;
+}
+
+.Bg_readonly{
+    background-color:#DADADA;
+    font-family: thsarabun;
+    font-size: 12px;
+}
+
+.Head1{
+    font-family: thsarabun;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.Head2{
+    font-family: thsarabun;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.HTopic{
+    font-family: thsarabun;
+    font-size:22px;
+    font-weight:bold;		
+}
+
+.HTopicUnderline{
+    font-family: thsarabun;
+    font-size:22px;
+    font-weight:bold;
+    text-decoration:underline;
+}
+
+.TitleHead{
+    font-family: thsarabun;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.TitleHeadB{
+    font-family: thsarabun;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.AngsanaNormal{
+    font-family: thsarabun;
+    font-size:18px;
+}
+.ORGANIZATION_NAME{
+    font-family: thsarabun;
+    font-size:18px;
+    color: #000066;
+}	
+.head{
+    font-family: thsarabun;
+    font-size:18px;
+    color: #000000;
+}		
+.TitleHeadUnderline{
+    font-family: thsarabun;
+    font-size:18px;
+    font-weight:bold;
+    text-decoration:underline;
+}
+
+.sh-txt {
+    font-family: thsarabun;
+    font-size: 23px;
+}
+
+.h-txt {
+    font-family: thsarabun;
+    font-size: 22px;
+}
+
+.m-txt {
+    font-family: thsarabun;
+    font-size: 23px;
+}
+
+.s-txt {
+    font-family: thsarabun;
+    font-size: 16px;
+}
+
+.Normaltxt {
+    font-size: 12px;
+    font-family: "thsarabun";
+    font-weight: normal;
+    color: #000000;
+}
+.Normaltxt_print9 {
+    font-size: 9px;
+    font-family: thsarabun;
+    font-weight: normal;
+    color: #FFFFFF;
+}
+.Normaltxt_print10 {
+    font-size: 10px;
+    font-family: thsarabun;
+    font-weight: normal;
+    color: #FFFFFF;
+}	
+.Normaltxt_print11 {
+    font-size: 11px;
+    font-family: thsarabun;
+    font-weight: normal;
+    color: #FFFFFF;
+}		
+.Normaltxt_print12 {
+    font-size: 12px;
+    font-family: thsarabun;
+    font-weight: normal;
+    color: #FFFFFF;
+}	
+.Normaltxt_print13 {
+    font-size: 13px;
+    font-family: thsarabun;
+    font-weight: normal;
+    color: #FFFFFF;
+}			
+.Normaltxt_print14 {
+    font-size: 14px;
+    font-family: thsarabun;
+    font-weight: normal;
+    color: #FFFFFF;
+}		
+.Normaltxt_print16 {
+    font-size: 16px;
+    font-family: thsarabun;
+    font-weight: normal;
+    color: #FFFFFF;
+}		
+.Normaltxtblue {
+    font-size: 12px;
+    font-family: "thsarabun";
+    font-weight: normal;
+    color: #0000FF;
+}
+
+.Normaltxtbold {
+    font-size: 12px;
+    font-family: "thsarabun";
+    font-weight: bold;
+    color: #000000;
+}
+.Normaltxtlinebold {
+    font-size: 12px;
+    font-family: "thsarabun";
+    font-weight: normal;
+    color: #000000;
+    font-weight: bold;		
+    text-decoration:underline;
+}
+
+.NormaltxtRad{
+    font-size: 12px;
+    font-family: "thsarabun";
+    font-weight: normal;
+    color: #FF0000;
+}
+
+
+.Normaltxtline {
+    font-size: 12px;
+    font-family: "thsarabun";
+    font-weight: normal;
+    color: #000000;
+    text-decoration:underline;
+}
+
+
+.Normaltxtlinebold {
+    font-size: 12px;
+    font-family: "thsarabun";
+    font-weight: bold;
+    color: #000000;
+    text-decoration:underline;
+}	
+.color_tb1{
+    background:#DBE3F7;
+}
+.color_tb2{
+    background:#EFF1FA;
+}
+.ActiverowBG{
+    background-color:#F3F4F2;
+
+}
+
+.underline {
+    border-bottom: windowtext 1pt solid  ;
+}
+
+.doubleline{
+    border-bottom: windowtext 2pt solid  ;
+    border-bottom-style:double;
+}
+
+.dotline{
+    border-bottom: windowtext 1pt solid  ;
+    border-bottom-style:dotted;
+    border-bottom-width:2;
+}
+
+
+
+.styletital {
+    font-family: "thsarabun";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: bold;
+    color: #FF9933;
+}
+
+.td_all{
+
+    border-top-style: solid;
+    border-top-color:#000000; 
+    border-top-width: 1px; 
+    border-bottom-style: solid; 	
+    border-bottom-color:#000000; 
+    border-bottom-width: 1px
+}
+.td_foot{
+
+    border-bottom-style: solid; 
+    border-bottom-color:#000000; 
+    border-bottom-width: 1px
+}
+.td_head{
+
+    border-top-style: solid;
+    border-top-color:#000000; 
+    border-top-width: 1px; 
+}
+.td_dashed{
+    border-bottom-style: dotted;
+    border-bottom-color:#000000; 
+    border-bottom-width: 1px;
+}
+.td_dashed1{
+    border-bottom-style: dotted;
+    border-bottom-color:#000000; 
+    border-bottom-width:thin;
+}
+
+.text_b{
+    font-size: 12px;
+    font-family: "thsarabun";
+    font-weight: normal;
+    font-weight:bold;
+    color:#31499C;
+}
+
+

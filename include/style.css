@@ -1,0 +1,217 @@
+BODY {
+	FONT-SIZE: 13px; MARGIN: 0px; COLOR: #000000; FONT-FAMILY: "Tahoma"
+}
+.copyright {
+	COLOR: #e1e1e1
+}
+A:link {
+	COLOR: #2222bb; TEXT-DECORATION: none
+}
+A:visited {
+	COLOR: #2222bb; TEXT-DECORATION: none
+}
+A:active {
+	COLOR: #ff6600; TEXT-DECORATION: none
+}
+A:hover {
+	COLOR: #ff6600; TEXT-DECORATION: none
+}
+.mytext_normal {
+	FONT: 13px "Tahoma"
+}
+.myhead {
+	FONT: 23px "Tahoma"
+}
+.button{
+	cursor:hand;
+}
+
+.inputnormalnumeric{
+		font-family: Tahoma;
+		font-size: 12px;
+		text-align:right;
+		border-style:solid;
+}
+.inputtext{
+		FONT-FAMILY: Tahoma, verdana, sans-serif;
+		font-size: 14px;
+		text-align:left;
+		background-color:#EFFCFC;
+		color:#000099;
+		border-color:#006699;
+}
+.inputnumeric{
+		FONT-FAMILY: Tahoma, verdana, sans-serif;
+		font-size: 12px;
+		text-align:right;
+		background-color:#E1ECFD;
+		color:#000099;		
+		border-style:solid;
+}
+.inputsummarize{
+		FONT-FAMILY: Tahoma, verdana, sans-serif;
+		font-size: 12px;
+		text-align:right;
+		background-color:#ECECE8;
+		color:#000099;
+		border-bottom-style:none;
+		
+}
+
+.inputgetvalue{
+		FONT-FAMILY: Tahoma, verdana, sans-serif;
+		font-size: 12px;
+		text-align:right;
+		background-color:#F9EAC6;
+		color:#000099;
+		border-style:solid;
+}
+
+.inputcalculate{
+		FONT-FAMILY: Tahoma, verdana, sans-serif;
+		font-size: 12px;
+		text-align:right;
+		background-color:#C5E6B5;
+		color:#000099;	
+		border-style:solid;
+}
+
+.text_money{
+		FONT-FAMILY: Tahoma, verdana, sans-serif;
+		font-size: 10px;
+}
+.text_label{
+	font-family: AngsanaUPC;
+	font-size: 20px;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+}
+
+.text_label_line{
+	font-family: AngsanaUPC;
+	font-size: 20px;
+	text-decoration:underline;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+}
+
+.text_label_doubleline{
+	font-family: AngsanaUPC;
+	font-size: 20px;
+	border-bottom-style:double;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+}
+
+.text_label_title{
+	font-family: AngsanaUPC;
+	font-size: 20px;
+	font-weight:bold;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+}
+
+.text_label_title_line{
+	font-family: AngsanaUPC;
+	font-size: 20px;
+	text-decoration:underline;
+	font-weight:bold;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+}
+.text_label_title_doubleline{
+	font-family: AngsanaUPC;
+	font-size: 20px;
+	border-bottom-style:double;
+	font-weight:bold;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+}
+.text_border_title_line{
+	font-family: AngsanaUPC;
+	font-size: 20px;
+	border-bottom-style:solid;
+	border-bottom-color:#000000;
+	border-bottom-width:thin;
+	font-weight:bold;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+}
+.text_border_line{
+	font-family: AngsanaUPC;
+	font-size: 20px;
+	border-bottom-style:solid;
+	border-bottom-color:#000000;
+	border-bottom-width:thin;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+}
+
+.text_b{
+		font-weight:bold;
+}
+.text_i{
+		font-style:italic;
+}
+.text_colorred{
+		color:#FF0000;
+}
+.text_colorblue{
+		color:#0000FF;
+}
+.text_underline{
+			border-bottom-style:solid;
+}
+.text_undoublederline{
+			border-bottom-style:double;
+}
+
+
+.text_label_header{
+	font-family: AngsanaUPC;
+	font-size: 24px;
+	font-weight:bold;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+}
+
+.text_label_header_line{
+	font-family: AngsanaUPC;
+	font-size: 24px;
+	text-decoration:underline;
+	font-weight:bold;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+}
+
+
+INPUT {
+	FONT-WEIGHT: normal; FONT-SIZE: 13px; COLOR: #000000; FONT-FAMILY: "Tahoma"
+}
+TEXTAREA {
+	FONT-WEIGHT: normal; FONT-SIZE: 13px;  COLOR: #000000; FONT-FAMILY: "Tahoma"; HEIGHT: 80px
+}
+TABLE {
+	FONT: 13px "Tahoma"
+}
+SELECT {
+	FONT: 13px "Tahoma"
+}
+.success0 {
+	color:#009966;
+	font-size:14px;
+}
+.titleBody {
+	font-family:Tahoma;
+	font-size:16px;
+}
